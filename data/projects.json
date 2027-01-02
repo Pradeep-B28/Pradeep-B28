@@ -13,7 +13,7 @@
         "problem":  "Manual campus hiring drives lacked automated evaluation and real-time student progress tracking.",
         "built":  "A technical placement platform I designed and built with in-browser code execution and progress dashboards.",
         "result":  "Automated candidate evaluation and streamlined technical hiring pipelines.",
-        "liveUrl":  "https://reachsoftech.onrender.com/home",
+        "liveUrl":  "https://reachsoftech.vercel.app",
         "codeUrl":  null,
         "image":  "assets/images/projects/softech.webp",
         "featured":  true,

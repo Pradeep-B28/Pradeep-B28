@@ -194,7 +194,7 @@ function renderFeaturedWork(featuredProjects) {
               <span class="browser-dot"></span>
               <span class="browser-dot"></span>
               <span class="browser-dot"></span>
-              <span class="browser-url-pill">reachsoftech.onrender.com</span>
+              <span class="browser-url-pill">reachsoftech.vercel.app</span>
             </div>
             <img src="${p.image}" alt="Screenshot of ${escapeHtml(p.title)}" class="browser-img" width="1200" height="675" loading="lazy" />
           </div>

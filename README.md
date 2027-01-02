@@ -35,11 +35,11 @@ I build full-stack platforms, database safety tooling and algorithm visualizers,
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://reachsoftech.onrender.com/home"><img src="assets/images/projects/softech.webp" alt="Softech screenshot"></a>
+<a href="https://reachsoftech.vercel.app"><img src="assets/images/projects/softech.webp" alt="Softech screenshot"></a>
 <h3>Softech</h3>
 Placement portal for campus recruitment drives, live training and candidate evaluation. In production.<br>
-<sub>Python, Flask 3, PostgreSQL, Render</sub><br>
-<a href="https://reachsoftech.onrender.com/home"><b>Live app</b></a>
+<sub>Python, Flask 3, PostgreSQL, Vercel</sub><br>
+<a href="https://reachsoftech.vercel.app"><b>Live app</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://nammaroute-sigma.vercel.app/"><img src="assets/images/projects/nammaroute.webp" alt="Namma Route screenshot"></a>
